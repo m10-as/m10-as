@@ -28,6 +28,13 @@ A consumer-complaint intelligence application built around public CFPB data. It 
 **Stack:** Python · DuckDB · pandas · scikit-learn · React · TypeScript  
 **[Explore the live demo](https://conductwatch.amazingmazin200.chatgpt.site)**
 
+### [K-Means Workbench](https://github.com/m10-as/k-means-workbench)
+
+When does splitting a million points across workers actually save time? I built a desktop app that runs the same K-means algorithm sequentially, with multiprocessing and on a local Dask cluster. The live timeline shows which worker processed each chunk and how Dask recovers interrupted work.
+
+**Stack:** Python · NumPy · PyQt6 · Dask Distributed · scikit-learn for verification  
+**[Download the Windows app and source](https://github.com/m10-as/k-means-workbench/archive/refs/heads/main.zip)** · [Read the performance report](https://github.com/m10-as/k-means-workbench/blob/main/K-Means%20Final%20Report.pdf)
+
 ### [Regression and Classification Studies](https://github.com/m10-as/Machine-Learning)
 
 An academic machine learning repository covering exploratory analysis, preprocessing, and comparisons of linear, polynomial, and logistic regression models.
